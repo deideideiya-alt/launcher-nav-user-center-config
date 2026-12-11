@@ -99,6 +99,14 @@
     .field-label { color: #1f2329; font-size: 13px; font-weight: 600; margin-bottom: 12px; display: flex; align-items: center; gap: 6px; }
     .field-label .req { color: var(--required); font-weight: 400; }
     .field-hint { color: var(--muted); font-size: 12px; font-weight: 400; margin-left: 2px; }
+    .field-note {
+      display: flex; align-items: flex-start; gap: 8px;
+      margin-top: 12px; padding: 9px 12px;
+      background: #f0f7ff; border: 1px solid #cfe3ff; border-radius: 6px;
+      color: #4a5568; font-size: 12px; line-height: 1.65; max-width: 720px;
+    }
+    .field-note svg { width: 14px; height: 14px; flex: 0 0 14px; color: var(--primary); margin-top: 2px; }
+    .field-note b { color: #2b5fa8; font-weight: 600; }
 
     /* Mode radios */
     .mode-row { display: flex; align-items: center; gap: 26px; }
@@ -404,6 +412,10 @@
           <div class="sort-item" draggable="true"><span class="grip"><svg viewBox="0 0 12 12" fill="currentColor"><circle cx="4" cy="3" r="1"/><circle cx="8" cy="3" r="1"/><circle cx="4" cy="6" r="1"/><circle cx="8" cy="6" r="1"/><circle cx="4" cy="9" r="1"/><circle cx="8" cy="9" r="1"/></svg></span><span>Kids</span><span></span></div>
           <div class="sort-item" draggable="true"><span class="grip"><svg viewBox="0 0 12 12" fill="currentColor"><circle cx="4" cy="3" r="1"/><circle cx="8" cy="3" r="1"/><circle cx="4" cy="6" r="1"/><circle cx="8" cy="6" r="1"/><circle cx="4" cy="9" r="1"/><circle cx="8" cy="9" r="1"/></svg></span><span>Search</span><svg class="edit" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20h4l10-10-4-4L4 16v4z"/><path d="M13.5 6.5l4 4"/></svg></div>
           <div class="sort-item" draggable="true"><span class="grip"><svg viewBox="0 0 12 12" fill="currentColor"><circle cx="4" cy="3" r="1"/><circle cx="8" cy="3" r="1"/><circle cx="4" cy="6" r="1"/><circle cx="8" cy="6" r="1"/><circle cx="4" cy="9" r="1"/><circle cx="8" cy="9" r="1"/></svg></span><span>Media</span><svg class="edit" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20h4l10-10-4-4L4 16v4z"/><path d="M13.5 6.5l4 4"/></svg></div>
+        </div>
+        <div class="field-note" role="note">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01" stroke-linecap="round"/></svg>
+          <span><b>Notes:</b>TV+3.7及以上不会展示侧边栏，主页配置请选择Home，然后去布局方案中设置对应开屏Tab。</span>
         </div>
       </div>
 
