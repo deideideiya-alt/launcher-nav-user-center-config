@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>布局方案 / 导航栏重构 | 海外综合Launcher</title>
+  <title>布局方案 / 侧边栏配置 | 海外综合Launcher</title>
   <style>
     :root {
       --primary: #1677ff;
@@ -382,7 +382,7 @@
         <div class="step-line done"></div>
         <div class="step clickable" id="step2Btn" onclick="showStep(2)" role="button" tabindex="0"><div class="step-circle active" id="step2Circle">2</div><span class="step-title active" id="step2Title">布局方案</span></div>
         <div class="step-line" id="step2Line"></div>
-        <div class="step clickable" id="step3Btn" onclick="showStep(3)" role="button" tabindex="0"><div class="step-circle" id="step3Circle">3</div><span class="step-title" id="step3Title">导航栏重构</span></div>
+        <div class="step clickable" id="step3Btn" onclick="showStep(3)" role="button" tabindex="0"><div class="step-circle" id="step3Circle">3</div><span class="step-title" id="step3Title">侧边栏配置</span></div>
         <div class="step-line"></div>
         <div class="step"><div class="step-circle">4</div><span class="step-title">精细化分众</span></div>
         <div class="step-line"></div>
@@ -410,8 +410,8 @@
       <div class="tab-list" id="tabList" aria-label="Tab布局列表"></div>
     </section>
 
-    <!-- ============ Step 3: 导航栏重构 ============ -->
-    <section class="card panel view" id="view3" aria-label="导航栏重构配置" hidden>
+    <!-- ============ Step 3: 侧边栏配置 ============ -->
+    <section class="card panel view" id="view3" aria-label="侧边栏配置配置" hidden>
       <div class="field">
         <div class="field-label"><span class="req">*</span>主页配置</div>
         <div class="mode-row">
@@ -784,7 +784,7 @@
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
     function goNext() {
-      if (currentStep === 2) { showStep(3); showToast('已进入：导航栏重构'); }
+      if (currentStep === 2) { showStep(3); showToast('已进入：侧边栏配置'); }
       else showToast('下一步：精细化分众');
     }
     function goPrev() {
